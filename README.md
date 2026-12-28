@@ -11,6 +11,10 @@
   Vibe coder, open-source contributor, founder of <a href="https://phstorece.tech">PH Store</a>.
 </p>
 
+<p align="center">
+  Interested in the intersection of software engineering and AI, with a focus on software testing, static analysis, and mining software repositories.
+</p>
+
 <h3 align="center">Currently building</h3>
 
 <p align="center">
